@@ -1,0 +1,339 @@
+{
+  "id": 40220,
+  "platform": "google_meet",
+  "native_meeting_id": "gzv-cdmz-tmi",
+  "constructed_meeting_url": "https://meet.google.com/gzv-cdmz-tmi",
+  "status": "active",
+  "start_time": "2026-11-26T18:15:39.497419Z",
+  "end_time": null,
+  "recordings": [
+    {
+      "id": 633192025213,
+      "source": "bot",
+      "status": "in_progress",
+      "user_id": 5386,
+      "created_at": "2026-11-26T18:15:55.598690Z",
+      "meeting_id": 40220,
+      "media_files": [
+        {
+          "id": 556087492786,
+          "type": "audio",
+          "format": "webm",
+          "is_final": false,
+          "metadata": {
+            "sample_rate": 16000
+          },
+          "chunk_seq": 3,
+          "created_at": "2026-11-26T18:16:40.732957Z",
+          "chunk_count": 4,
+          "finalized_at": null,
+          "finalized_by": null,
+          "storage_path": "recordings/5386/633192025213/33c8f876-85e2-4f56-ac68-5356913e4f7b/audio/000003.webm",
+          "first_chunk_at": "2026-11-26T18:15:55.598721Z",
+          "file_size_bytes": 919528,
+          "storage_backend": "s3",
+          "duration_seconds": null,
+          "capture_started_at_ms": 1795716940658,
+          "last_chunk_size_bytes": 221230
+        }
+      ],
+      "session_uid": "33c8f876-85e2-4f56-ac68-5356913e4f7b",
+      "completed_at": null,
+      "playback_url": {
+        "audio": "/recordings/633192025213/master?type=audio",
+        "video": null
+      }
+    }
+  ],
+  "notes": null,
+  "data": {
+    "recordings": [
+      {
+        "id": 633192025213,
+        "source": "bot",
+        "status": "in_progress",
+        "user_id": 5386,
+        "created_at": "2026-11-26T18:15:55.598690Z",
+        "meeting_id": 40220,
+        "media_files": [
+          {
+            "id": 556087492786,
+            "type": "audio",
+            "format": "webm",
+            "is_final": false,
+            "metadata": {
+              "sample_rate": 16000
+            },
+            "chunk_seq": 3,
+            "created_at": "2026-11-26T18:16:40.732957Z",
+            "chunk_count": 4,
+            "finalized_at": null,
+            "finalized_by": null,
+            "storage_path": "recordings/5386/633192025213/33c8f876-85e2-4f56-ac68-5356913e4f7b/audio/000003.webm",
+            "first_chunk_at": "2026-11-26T18:15:55.598721Z",
+            "file_size_bytes": 919528,
+            "storage_backend": "s3",
+            "duration_seconds": null,
+            "capture_started_at_ms": 1795716940658,
+            "last_chunk_size_bytes": 221230
+          }
+        ],
+        "session_uid": "33c8f876-85e2-4f56-ac68-5356913e4f7b",
+        "completed_at": null,
+        "playback_url": {
+          "audio": "/recordings/633192025213/master?type=audio",
+          "video": null
+        }
+      }
+    ],
+    "meet_respawn": {
+      "rule": "retry_signed_in",
+      "spawn": {
+        "task": "transcribe",
+        "bot_name": "shura",
+        "automatic_leave": {
+          "waitingRoomTimeout": 900000
+        },
+        "transcription_tier": "realtime"
+      },
+      "state": "running",
+      "attempts": [],
+      "first_at": "2026-11-26T18:14:59.150295+00:00"
+    },
+    "recording_enabled": true,
+    "service_authority": {
+      "mode": "enforce",
+      "allow": true,
+      "reason": "allowed",
+      "enforced": true,
+      "decided_at": "2026-11-26T18:16:40.190000+00:00",
+      "request_id": "meeting-session:33c8f876-85e2-4f56-ac68-5356913e4f7b:continue:2026-11-26T18:16:39.475000+00:00",
+      "stop_scope": null,
+      "decision_id": "service-authority:eb099a37cde89fa2a9f3f37ec63b136718e9fcdb6ed269897d5ae8287e20aaf0",
+      "service_mode": "bot",
+      "last_boundary_at": "2026-11-26T18:16:39.475000+00:00",
+      "last_decision_id": "service-authority:eb099a37cde89fa2a9f3f37ec63b136718e9fcdb6ed269897d5ae8287e20aaf0",
+      "service_identity": "meeting-session:33c8f876-85e2-4f56-ac68-5356913e4f7b",
+      "authority_version": "service-authority.v1",
+      "teardown_confirmed": false,
+      "transcription_provider": "vexa",
+      "lifecycle_contract_version": "2026-07-28"
+    },
+    "status_transition": [
+      {
+        "to": "joining",
+        "from": null,
+        "source": "bot_callback",
+        "timestamp": "2026-11-26T18:15:04.405Z",
+        "timestamp_source": "producer"
+      },
+      {
+        "to": "active",
+        "from": "joining",
+        "source": "bot_callback",
+        "timestamp": "2026-11-26T18:15:39.475Z",
+        "timestamp_source": "producer"
+      }
+    ],
+    "transcribe_enabled": true,
+    "transcription_language": {
+      "source": "auto",
+      "language": null,
+      "allowed_languages": []
+    },
+    "transcription_provider": "vexa",
+    "constructed_meeting_url": "https://meet.google.com/gzv-cdmz-tmi"
+  },
+  "segments": [
+    {
+      "start": 1795716940.56,
+      "end": 1795716946.448,
+      "text": "no.",
+      "language": "es",
+      "speaker": "Arthur Tempest",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716940560",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:15:40.560000Z",
+      "absolute_end_time": "2026-11-26T18:15:46.448000Z"
+    },
+    {
+      "start": 1795716941.6,
+      "end": 1795716948.24,
+      "text": "no.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716941600",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:15:41.600000Z",
+      "absolute_end_time": "2026-11-26T18:15:48.240000Z"
+    },
+    {
+      "start": 1795716946.5,
+      "end": 1795716950.288,
+      "text": "no.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716946500",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:15:46.500000Z",
+      "absolute_end_time": "2026-11-26T18:15:50.288000Z"
+    },
+    {
+      "start": 1795716947.7,
+      "end": 1795716952.592,
+      "text": "no.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716947700",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:15:47.700000Z",
+      "absolute_end_time": "2026-11-26T18:15:52.592000Z"
+    },
+    {
+      "start": 1795716952.64,
+      "end": 1795716967.696,
+      "text": "Hello, hello. Hello, hello, hello.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716952640",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:15:52.640000Z",
+      "absolute_end_time": "2026-11-26T18:16:07.696000Z"
+    },
+    {
+      "start": 1795716965.76,
+      "end": 1795716981.227,
+      "text": "Hello, hello, hello, hello, hello.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:1",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716965760",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:05.760Z",
+      "absolute_end_time": "2026-11-26T18:16:21.227Z"
+    },
+    {
+      "start": 1795716979.067,
+      "end": 1795716983.531,
+      "text": "hello.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:1",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716979067",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:19.067Z",
+      "absolute_end_time": "2026-11-26T18:16:23.531Z"
+    },
+    {
+      "start": 1795716982.207,
+      "end": 1795716985.067,
+      "text": "hello.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:1",
+      "completed": true,
+      "segment_id": "ch-0:1:1795716982207",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:22.207Z",
+      "absolute_end_time": "2026-11-26T18:16:25.067Z"
+    },
+    {
+      "start": 1795716994.088,
+      "end": 1795716997.672,
+      "text": "hello.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:2",
+      "completed": false,
+      "segment_id": "ch-0:2:1795716994088",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:34.088Z",
+      "absolute_end_time": "2026-11-26T18:16:37.672Z"
+    },
+    {
+      "start": 1795716999.695,
+      "end": 1795717001.231,
+      "text": "They are.",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:2",
+      "completed": false,
+      "segment_id": "ch-0:2:1795716999695",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:39.695Z",
+      "absolute_end_time": "2026-11-26T18:16:41.231Z"
+    },
+    {
+      "start": 1795717000.155,
+      "end": 1795717002.255,
+      "text": "I am...",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:2",
+      "completed": false,
+      "segment_id": "ch-0:2:1795717000155",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:40.155Z",
+      "absolute_end_time": "2026-11-26T18:16:42.255Z"
+    },
+    {
+      "start": 1795717001.455,
+      "end": 1795717003.279,
+      "text": "I am...",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:2",
+      "completed": false,
+      "segment_id": "ch-0:2:1795717001455",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:41.455Z",
+      "absolute_end_time": "2026-11-26T18:16:43.279Z"
+    },
+    {
+      "start": 1795717002.475,
+      "end": 1795717005.071,
+      "text": "Yes, I did it!",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:2",
+      "completed": false,
+      "segment_id": "ch-0:2:1795717002475",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:42.475Z",
+      "absolute_end_time": "2026-11-26T18:16:45.071Z"
+    },
+    {
+      "start": 1795717003.495,
+      "end": 1795717006.095,
+      "text": "Who are you?",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:2",
+      "completed": false,
+      "segment_id": "ch-0:2:1795717003495",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:43.495Z",
+      "absolute_end_time": "2026-11-26T18:16:46.095Z"
+    },
+    {
+      "start": 1795717004.755,
+      "end": 1795717007.375,
+      "text": "Who are you?",
+      "language": "en",
+      "speaker": "Arthur Tempest",
+      "speaker_key": "ch-0:2",
+      "completed": false,
+      "segment_id": "ch-0:2:1795717004755",
+      "source": "glow-bound",
+      "absolute_start_time": "2026-11-26T18:16:44.755Z",
+      "absolute_end_time": "2026-11-26T18:16:47.375Z"
+    }
+  ]
+}
